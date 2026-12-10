@@ -26,6 +26,5 @@ node = "lts"
 "npm:taze" = "latest"
 "npm:tokens-cli" = { version = "latest", allow_low_downloads = true }
 "npm:vercel" = "latest"
-"npm:wrangler" = "latest"
 pnpm = "latest"
 yarn = "latest"
